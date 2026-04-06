@@ -1,0 +1,105 @@
+nathan@Nathans-Mac-mini PA-Vehicle-PersonalOnly % tree DMVRecords/src/main/java/io/github/nathanjrussell/vehicles
+DMVRecords/src/main/java/io/github/nathanjrussell/vehicles
+├── Vehicle.java
+├── categories
+│   └── noncommercial
+│       ├── NonCommercialVehicle.java
+│       ├── enums
+│       │   └── NonCommercialCategories.java
+│       ├── motorcycle
+│       │   ├── MotorCycle.java
+│       │   └── makes
+│       │       ├── bmw
+│       │       │   ├── Constants.java
+│       │       │   ├── Make.java
+│       │       │   ├── engines
+│       │       │   │   ├── CombustionEngine.java
+│       │       │   │   ├── ElectricEngine.java
+│       │       │   │   ├── enums
+│       │       │   │   │   ├── CombustionEngines.java
+│       │       │   │   │   └── ElectricEngines.java
+│       │       │   │   └── interfaces
+│       │       │   │       ├── ICombustionEngine.java
+│       │       │   │       ├── IElectricEngine.java
+│       │       │   │       └── IEngine.java
+│       │       │   └── enums
+│       │       │       ├── Frames.java
+│       │       │       └── Models.java
+│       │       ├── enums
+│       │       │   └── MotorcycleMakes.java
+│       │       └── harleydavidson
+│       │           ├── Constants.java
+│       │           ├── Make.java
+│       │           ├── engines
+│       │           │   ├── CombustionEngine.java
+│       │           │   ├── ElectricEngine.java
+│       │           │   ├── enums
+│       │           │   │   ├── CombustionEngines.java
+│       │           │   │   └── ElectricEngines.java
+│       │           │   └── interfaces
+│       │           │       ├── ICombustionEngine.java
+│       │           │       ├── IElectricEngine.java
+│       │           │       └── IEngine.java
+│       │           └── enums
+│       │               ├── Frames.java
+│       │               └── Models.java
+│       └── truck
+│           ├── Truck.java
+│           └── makes
+│               ├── chevy
+│               │   ├── Constants.java
+│               │   ├── Make.java
+│               │   ├── engines
+│               │   │   ├── CombustionEngine.java
+│               │   │   ├── ElectricEngine.java
+│               │   │   ├── enums
+│               │   │   │   ├── CombustionEngines.java
+│               │   │   │   └── ElectricEngines.java
+│               │   │   └── interfaces
+│               │   │       ├── ICombustionEngine.java
+│               │   │       ├── IElectricEngine.java
+│               │   │       └── IEngine.java
+│               │   └── enums
+│               │       ├── Frames.java
+│               │       └── Models.java
+│               ├── enums
+│               │   └── TruckMakes.java
+│               └── ford
+│                   ├── Constants.java
+│                   ├── Make.java
+│                   ├── engines
+│                   │   ├── CombustionEngine.java
+│                   │   ├── ElectricEngine.java
+│                   │   ├── enums
+│                   │   │   ├── CombustionEngines.java
+│                   │   │   └── ElectricEngines.java
+│                   │   └── interfaces
+│                   │       ├── ICombustionEngine.java
+│                   │       ├── IElectricEngine.java
+│                   │       └── IEngine.java
+│                   └── enums
+│                       ├── Frames.java
+│                       └── Models.java
+├── engines
+│   ├── ElectricMotor.java
+│   ├── Engine.java
+│   ├── InternalCombustionEngine.java
+│   ├── enums
+│   │   ├── EngineCategories.java
+│   │   ├── fuel_power
+│   │   │   ├── ElectricPowerMethod.java
+│   │   │   └── FuelTypes.java
+│   │   └── measurement_units
+│   │       ├── DisplacementUnit.java
+│   │       └── PowerOutputUnits.java
+│   └── interfaces
+│       ├── ICombustion.java
+│       ├── IElectric.java
+│       └── IEngine.java
+├── enums
+│   └── VehicleCategories.java
+└── interfaces
+    └── IMake.java
+
+37 directories, 64 files
+nathan@Nathans-Mac-mini PA-Vehicle-PersonalOnly % 
